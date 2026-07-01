@@ -1,0 +1,6 @@
+{
+  "Celebrities": {
+    "PhotosFolder": "C:\\Celebrities",
+    "ConnectionString": "Data Source=(localdb)\\MSSQLLocalDB; Initial Catalog=LES01; Integrated Security=True; TrustServerCertificate=True"
+  }
+}

@@ -1,0 +1,540 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\pages\\0.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\pages\\0.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\celebrities.config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\celebrities.config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\pages\\photopage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\pages\\photopage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\services\\routing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\services\\routing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\pages\\0.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\pages\\0.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\pages\\error.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\pages\\error.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\services\\celebritiesconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\services\\celebritiesconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\services\\databasedatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\services\\databasedatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\services\\middleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\services\\middleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\services\\celebritieserror.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\services\\celebritieserror.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\api\\photocelebrities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\api\\photocelebrities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE3658C5-3300-4DDF-A2AE-7607A364F120}|DAL_Celebrity\\DAL_Celebrity.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\dal_celebrity\\dal_celebrity.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CE3658C5-3300-4DDF-A2AE-7607A364F120}|DAL_Celebrity\\DAL_Celebrity.csproj|solutionrelative:dal_celebrity\\dal_celebrity.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\pages\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\pages\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\api\\lifeeventsendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\api\\lifeeventsendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\api\\celebritiesendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\api\\celebritiesendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2A0584-381E-436D-AF27-C1FE7CB72153}|DAL_Celebrity_MSSQL\\DAL_Celebrity_MSSQL.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\dal_celebrity_mssql\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2A0584-381E-436D-AF27-C1FE7CB72153}|DAL_Celebrity_MSSQL\\DAL_Celebrity_MSSQL.csproj|solutionrelative:dal_celebrity_mssql\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\pages\\photopage.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\pages\\photopage.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2A0584-381E-436D-AF27-C1FE7CB72153}|DAL_Celebrity_MSSQL\\DAL_Celebrity_MSSQL.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\dal_celebrity_mssql\\init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2A0584-381E-436D-AF27-C1FE7CB72153}|DAL_Celebrity_MSSQL\\DAL_Celebrity_MSSQL.csproj|solutionrelative:dal_celebrity_mssql\\init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2A0584-381E-436D-AF27-C1FE7CB72153}|DAL_Celebrity_MSSQL\\DAL_Celebrity_MSSQL.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\dal_celebrity_mssql\\liveevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2A0584-381E-436D-AF27-C1FE7CB72153}|DAL_Celebrity_MSSQL\\DAL_Celebrity_MSSQL.csproj|solutionrelative:dal_celebrity_mssql\\liveevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2A0584-381E-436D-AF27-C1FE7CB72153}|DAL_Celebrity_MSSQL\\DAL_Celebrity_MSSQL.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\dal_celebrity_mssql\\celebrity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2A0584-381E-436D-AF27-C1FE7CB72153}|DAL_Celebrity_MSSQL\\DAL_Celebrity_MSSQL.csproj|solutionrelative:dal_celebrity_mssql\\celebrity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\7\\7\\aspa\\aspa007_1\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{068C17B4-8ED2-4691-9DD4-B2511C19ADB5}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 733,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "ASPA007_1\\Pages\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "ASPA007_1\\Pages\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-06T14:08:34.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ASPA007_1\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ASPA007_1\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-06T13:41:27.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DAL_Celebrity",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\DAL_Celebrity\\DAL_Celebrity.csproj",
+              "RelativeDocumentMoniker": "DAL_Celebrity\\DAL_Celebrity.csproj",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\DAL_Celebrity\\DAL_Celebrity.csproj",
+              "RelativeToolTip": "DAL_Celebrity\\DAL_Celebrity.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-06T13:32:46.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\appsettings.json",
+              "RelativeDocumentMoniker": "ASPA007_1\\appsettings.json",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\appsettings.json",
+              "RelativeToolTip": "ASPA007_1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-03T11:30:49.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "ASPA007_1\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "ASPA007_1\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-23T13:53:30.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "0.cshtml",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\0.cshtml",
+              "RelativeDocumentMoniker": "ASPA007_1\\Pages\\0.cshtml",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\0.cshtml",
+              "RelativeToolTip": "ASPA007_1\\Pages\\0.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-27T10:52:07.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "ASPA007_1\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\Index.cshtml",
+              "RelativeToolTip": "ASPA007_1\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-27T10:52:28.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PhotoPage.cshtml",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\PhotoPage.cshtml",
+              "RelativeDocumentMoniker": "ASPA007_1\\Pages\\PhotoPage.cshtml",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\PhotoPage.cshtml",
+              "RelativeToolTip": "ASPA007_1\\Pages\\PhotoPage.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-27T12:17:33.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "0.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\0.cshtml.cs",
+              "RelativeDocumentMoniker": "ASPA007_1\\Pages\\0.cshtml.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\0.cshtml.cs",
+              "RelativeToolTip": "ASPA007_1\\Pages\\0.cshtml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwC8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T11:01:07.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\Error.cshtml",
+              "RelativeDocumentMoniker": "ASPA007_1\\Pages\\Error.cshtml",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\Error.cshtml",
+              "RelativeToolTip": "ASPA007_1\\Pages\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-27T10:54:19.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PhotoCelebrities.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\API\\PhotoCelebrities.cs",
+              "RelativeDocumentMoniker": "ASPA007_1\\API\\PhotoCelebrities.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\API\\PhotoCelebrities.cs",
+              "RelativeToolTip": "ASPA007_1\\API\\PhotoCelebrities.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T12:29:09.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Routing.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Services\\Routing.cs",
+              "RelativeDocumentMoniker": "ASPA007_1\\Services\\Routing.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Services\\Routing.cs",
+              "RelativeToolTip": "ASPA007_1\\Services\\Routing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T10:51:50.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Program.cs",
+              "RelativeDocumentMoniker": "ASPA007_1\\Program.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Program.cs",
+              "RelativeToolTip": "ASPA007_1\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T11:39:55.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "ASPA007_1\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "ASPA007_1\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-23T13:53:31.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "ASPA007_1\\Pages\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\Privacy.cshtml",
+              "RelativeToolTip": "ASPA007_1\\Pages\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-23T14:54:55.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Middleware.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Services\\Middleware.cs",
+              "RelativeDocumentMoniker": "ASPA007_1\\Services\\Middleware.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Services\\Middleware.cs",
+              "RelativeToolTip": "ASPA007_1\\Services\\Middleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T10:51:23.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Error.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\Error.cshtml.cs",
+              "RelativeDocumentMoniker": "ASPA007_1\\Pages\\Error.cshtml.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\Error.cshtml.cs",
+              "RelativeToolTip": "ASPA007_1\\Pages\\Error.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T11:01:00.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "ASPA007_1\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "ASPA007_1\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T11:00:13.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CelebritiesError.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Services\\CelebritiesError.cs",
+              "RelativeDocumentMoniker": "ASPA007_1\\Services\\CelebritiesError.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Services\\CelebritiesError.cs",
+              "RelativeToolTip": "ASPA007_1\\Services\\CelebritiesError.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T10:51:14.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DatabaseDatabase.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Services\\DatabaseDatabase.cs",
+              "RelativeDocumentMoniker": "ASPA007_1\\Services\\DatabaseDatabase.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Services\\DatabaseDatabase.cs",
+              "RelativeToolTip": "ASPA007_1\\Services\\DatabaseDatabase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T10:51:17.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CelebritiesConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Services\\CelebritiesConfiguration.cs",
+              "RelativeDocumentMoniker": "ASPA007_1\\Services\\CelebritiesConfiguration.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Services\\CelebritiesConfiguration.cs",
+              "RelativeToolTip": "ASPA007_1\\Services\\CelebritiesConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T10:51:00.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LifeeventsEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\API\\LifeeventsEndpoints.cs",
+              "RelativeDocumentMoniker": "ASPA007_1\\API\\LifeeventsEndpoints.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\API\\LifeeventsEndpoints.cs",
+              "RelativeToolTip": "ASPA007_1\\API\\LifeeventsEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T12:16:06.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CelebritiesEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\API\\CelebritiesEndpoints.cs",
+              "RelativeDocumentMoniker": "ASPA007_1\\API\\CelebritiesEndpoints.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\API\\CelebritiesEndpoints.cs",
+              "RelativeToolTip": "ASPA007_1\\API\\CelebritiesEndpoints.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T12:15:01.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PhotoPage.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\PhotoPage.cshtml.cs",
+              "RelativeDocumentMoniker": "ASPA007_1\\Pages\\PhotoPage.cshtml.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Pages\\PhotoPage.cshtml.cs",
+              "RelativeToolTip": "ASPA007_1\\Pages\\PhotoPage.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T11:00:41.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\DAL_Celebrity_MSSQL\\Repository.cs",
+              "RelativeDocumentMoniker": "DAL_Celebrity_MSSQL\\Repository.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\DAL_Celebrity_MSSQL\\Repository.cs",
+              "RelativeToolTip": "DAL_Celebrity_MSSQL\\Repository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAswBcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T10:35:42.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Celebrity.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\DAL_Celebrity_MSSQL\\Celebrity.cs",
+              "RelativeDocumentMoniker": "DAL_Celebrity_MSSQL\\Celebrity.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\DAL_Celebrity_MSSQL\\Celebrity.cs",
+              "RelativeToolTip": "DAL_Celebrity_MSSQL\\Celebrity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T11:43:42.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Init.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\DAL_Celebrity_MSSQL\\Init.cs",
+              "RelativeDocumentMoniker": "DAL_Celebrity_MSSQL\\Init.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\DAL_Celebrity_MSSQL\\Init.cs",
+              "RelativeToolTip": "DAL_Celebrity_MSSQL\\Init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T10:36:10.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Celebrities.config.json",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Celebrities.config.json",
+              "RelativeDocumentMoniker": "ASPA007_1\\Celebrities.config.json",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\Celebrities.config.json",
+              "RelativeToolTip": "ASPA007_1\\Celebrities.config.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-27T10:37:23.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Liveevent.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\DAL_Celebrity_MSSQL\\Liveevent.cs",
+              "RelativeDocumentMoniker": "DAL_Celebrity_MSSQL\\Liveevent.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\DAL_Celebrity_MSSQL\\Liveevent.cs",
+              "RelativeToolTip": "DAL_Celebrity_MSSQL\\Liveevent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T11:43:37.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "ASPA007_1\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "ASPA007_1\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-24T11:40:31.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "ASPA007_1\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\7\\7\\ASPA\\ASPA007_1\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "ASPA007_1\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-05-24T11:40:22.296Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

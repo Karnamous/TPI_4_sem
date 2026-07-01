@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B3BAD9F2-C1B6-4649-BFE3-A6E5005A6277}|Test_ASPA005_3\\Test_ASPA005_3.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\aspa\\test_aspa005_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3BAD9F2-C1B6-4649-BFE3-A6E5005A6277}|Test_ASPA005_3\\Test_ASPA005_3.csproj|solutionrelative:test_aspa005_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C70CC31A-9637-42B7-AA37-E75EFDBD42E7}|ASPA005_3\\ASPA005_3.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\aspa\\aspa005_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C70CC31A-9637-42B7-AA37-E75EFDBD42E7}|ASPA005_3\\ASPA005_3.csproj|solutionrelative:aspa005_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7574FEDD-7525-4BE7-A00D-2723000248BD}|ASPA005_2\\ASPA005_2.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\aspa\\aspa005_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7574FEDD-7525-4BE7-A00D-2723000248BD}|ASPA005_2\\ASPA005_2.csproj|solutionrelative:aspa005_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F39C704-56D1-4E2D-B979-6B90786557CE}|ASPA005_1\\ASPA005_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\aspa\\aspa005_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F39C704-56D1-4E2D-B979-6B90786557CE}|ASPA005_1\\ASPA005_1.csproj|solutionrelative:aspa005_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F39C704-56D1-4E2D-B979-6B90786557CE}|ASPA005_1\\ASPA005_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\aspa\\aspa005_1\\staticfiles\\celebrities.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5F39C704-56D1-4E2D-B979-6B90786557CE}|ASPA005_1\\ASPA005_1.csproj|solutionrelative:aspa005_1\\staticfiles\\celebrities.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Celebrities.json",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA\\ASPA005_1\\StaticFiles\\Celebrities.json",
+              "RelativeDocumentMoniker": "ASPA005_1\\StaticFiles\\Celebrities.json",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA\\ASPA005_1\\StaticFiles\\Celebrities.json",
+              "RelativeToolTip": "ASPA005_1\\StaticFiles\\Celebrities.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-25T15:36:05.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA\\Test_ASPA005_3\\Program.cs",
+              "RelativeDocumentMoniker": "Test_ASPA005_3\\Program.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA\\Test_ASPA005_3\\Program.cs",
+              "RelativeToolTip": "Test_ASPA005_3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T15:01:14.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA\\ASPA005_3\\Program.cs",
+              "RelativeDocumentMoniker": "ASPA005_3\\Program.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA\\ASPA005_3\\Program.cs",
+              "RelativeToolTip": "ASPA005_3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T14:56:40.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA\\ASPA005_2\\Program.cs",
+              "RelativeDocumentMoniker": "ASPA005_2\\Program.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA\\ASPA005_2\\Program.cs",
+              "RelativeToolTip": "ASPA005_2\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAlwIMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T14:56:13.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA\\ASPA005_1\\Program.cs",
+              "RelativeDocumentMoniker": "ASPA005_1\\Program.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA\\ASPA005_1\\Program.cs",
+              "RelativeToolTip": "ASPA005_1\\Program.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T14:56:20.001Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

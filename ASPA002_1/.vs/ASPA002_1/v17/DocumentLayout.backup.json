@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA002_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{04CA9B50-174E-48CB-8834-6F5B9A1CEC1B}|..\\ASPA002_3\\ASPA002_3.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\aspa002_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C5161C2-546B-4069-870A-0919724CC180}|ASPA002_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\aspa002_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C5161C2-546B-4069-870A-0919724CC180}|ASPA002_1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858F06BB-1F68-4E37-B0AD-2F5309D9CB55}|..\\ASPA002_2\\ASPA002_2.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\aspa002_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C5161C2-546B-4069-870A-0919724CC180}|ASPA002_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\aspa002_1\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C5161C2-546B-4069-870A-0919724CC180}|ASPA002_1.csproj|solutionrelative:wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C5161C2-546B-4069-870A-0919724CC180}|ASPA002_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\aspa002_1\\wwwroot\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{2C5161C2-546B-4069-870A-0919724CC180}|ASPA002_1.csproj|solutionrelative:wwwroot\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C5161C2-546B-4069-870A-0919724CC180}|ASPA002_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\aspa002_1\\wwwroot\\calc.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{2C5161C2-546B-4069-870A-0919724CC180}|ASPA002_1.csproj|solutionrelative:wwwroot\\calc.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 202,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA002_3\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ASPA002_3\\Program.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA002_3\\Program.cs",
+              "RelativeToolTip": "..\\ASPA002_3\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T15:17:08.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA002_2\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ASPA002_2\\Program.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA002_2\\Program.cs",
+              "RelativeToolTip": "..\\ASPA002_2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T14:37:02.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA002_1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA002_1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T17:12:03.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.html",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA002_1\\wwwroot\\Index.html",
+              "RelativeDocumentMoniker": "wwwroot\\Index.html",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA002_1\\wwwroot\\Index.html",
+              "RelativeToolTip": "wwwroot\\Index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-02-15T17:18:05.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "index.css",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA002_1\\wwwroot\\index.css",
+              "RelativeDocumentMoniker": "wwwroot\\index.css",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA002_1\\wwwroot\\index.css",
+              "RelativeToolTip": "wwwroot\\index.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-02-15T17:17:34.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Calc.js",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA002_1\\wwwroot\\Calc.js",
+              "RelativeDocumentMoniker": "wwwroot\\Calc.js",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA002_1\\wwwroot\\Calc.js",
+              "RelativeToolTip": "wwwroot\\Calc.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-02-15T17:14:51.293Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

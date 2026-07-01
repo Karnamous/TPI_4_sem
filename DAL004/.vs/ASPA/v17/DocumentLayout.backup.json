@@ -1,0 +1,175 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\DAL004\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1A05C605-B2D5-4DEC-8F62-C6C3BC97AD77}|..\\Test_DAL004\\Test_DAL004.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\test_dal004\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48BE9D04-B35F-42F7-BBD2-2EEA24AB03C8}|..\\ASPA004_3\\ASPA004_3.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\aspa004_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E3CDF6D-EC15-4DEA-9C6B-288C09BE35F6}|DAL004.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\dal004\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E3CDF6D-EC15-4DEA-9C6B-288C09BE35F6}|DAL004.csproj|solutionrelative:repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E3CDF6D-EC15-4DEA-9C6B-288C09BE35F6}|DAL004.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\dal004\\celebrity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E3CDF6D-EC15-4DEA-9C6B-288C09BE35F6}|DAL004.csproj|solutionrelative:celebrity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD5AE8FE-251B-442B-9B4B-3416D5695E9E}|..\\ASPA004_1\\ASPA004_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\aspa004_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{615CCC6D-6153-4B9D-B723-01CA360FF101}|..\\ASPA004_2\\ASPA004_2.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\aspa004_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E3CDF6D-EC15-4DEA-9C6B-288C09BE35F6}|DAL004.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\dal004\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E3CDF6D-EC15-4DEA-9C6B-288C09BE35F6}|DAL004.csproj|solutionrelative:irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48BE9D04-B35F-42F7-BBD2-2EEA24AB03C8}|..\\ASPA004_3\\ASPA004_3.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\aspa004_3\\staticfiles\\celebrities.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{615CCC6D-6153-4B9D-B723-01CA360FF101}|..\\ASPA004_2\\ASPA004_2.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\aspa004_2\\celebrities\\celebrities.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD5AE8FE-251B-442B-9B4B-3416D5695E9E}|..\\ASPA004_1\\ASPA004_1.csproj|c:\\users\\vkorz\\desktop\\\u0442\u043F\u0438\\aspa004_1\\celebrities\\celebrities.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 202,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA004_2\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ASPA004_2\\Program.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA004_2\\Program.cs",
+              "RelativeToolTip": "..\\ASPA004_2\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T13:00:21.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA004_1\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ASPA004_1\\Program.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA004_1\\Program.cs",
+              "RelativeToolTip": "..\\ASPA004_1\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T13:00:18.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\Test_DAL004\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Test_DAL004\\Program.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\Test_DAL004\\Program.cs",
+              "RelativeToolTip": "..\\Test_DAL004\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T13:00:13.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Celebrities.json",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA004_3\\StaticFiles\\Celebrities.json",
+              "RelativeDocumentMoniker": "..\\ASPA004_3\\StaticFiles\\Celebrities.json",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA004_3\\StaticFiles\\Celebrities.json",
+              "RelativeToolTip": "..\\ASPA004_3\\StaticFiles\\Celebrities.json",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-17T16:31:32.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Celebrities.json",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA004_2\\Celebrities\\Celebrities.json",
+              "RelativeDocumentMoniker": "..\\ASPA004_2\\Celebrities\\Celebrities.json",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA004_2\\Celebrities\\Celebrities.json",
+              "RelativeToolTip": "..\\ASPA004_2\\Celebrities\\Celebrities.json",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-17T16:31:20.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Celebrities.json",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA004_1\\Celebrities\\Celebrities.json",
+              "RelativeDocumentMoniker": "..\\ASPA004_1\\Celebrities\\Celebrities.json",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA004_1\\Celebrities\\Celebrities.json",
+              "RelativeToolTip": "..\\ASPA004_1\\Celebrities\\Celebrities.json",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-17T16:31:07.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\DAL004\\Repository.cs",
+              "RelativeDocumentMoniker": "Repository.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\DAL004\\Repository.cs",
+              "RelativeToolTip": "Repository.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAA8wF4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:51:04.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\DAL004\\IRepository.cs",
+              "RelativeDocumentMoniker": "IRepository.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\DAL004\\IRepository.cs",
+              "RelativeToolTip": "IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:50:44.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA004_3\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ASPA004_3\\Program.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\ASPA004_3\\Program.cs",
+              "RelativeToolTip": "..\\ASPA004_3\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T13:00:23.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Celebrity.cs",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\DAL004\\Celebrity.cs",
+              "RelativeDocumentMoniker": "Celebrity.cs",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u0422\u041F\u0418\\DAL004\\Celebrity.cs",
+              "RelativeToolTip": "Celebrity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:50:29.929Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

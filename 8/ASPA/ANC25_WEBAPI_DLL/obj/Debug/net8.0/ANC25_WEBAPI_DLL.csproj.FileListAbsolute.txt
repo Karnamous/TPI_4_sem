@@ -1,0 +1,469 @@
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.csproj.AssemblyReference.cache
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.AssemblyInfoInputs.cache
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.AssemblyInfo.cs
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.csproj.CoreCompileInputs.cache
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\ANC25_WEBAPI_DLL.staticwebassets.endpoints.json
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\ANC25_WEBAPI_DLL.deps.json
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\ANC25_WEBAPI_DLL.runtimeconfig.json
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\ANC25_WEBAPI_DLL.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\ANC25_WEBAPI_DLL.pdb
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Net.Http.Formatting.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.DotNet.PlatformAbstractions.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.DistributedTask.Common.Contracts.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\MS.TF.Pipelines.WebApi.NetStandard.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Azure.DevOps.Comments.WebApi.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Azure.Pipelines.WebApi.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Build2.WebApi.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Core.WebApi.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Dashboards.WebApi.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Policy.WebApi.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.SourceControl.WebApi.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Test.WebApi.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.TestManagement.WebApi.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Wiki.WebApi.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Work.WebApi.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.WorkItemTracking.Process.WebApi.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.WorkItemTracking.WebApi.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.VisualStudio.Services.TestManagement.TestPlanning.WebApi.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.VisualStudio.Services.TestResults.WebApi.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Common.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.VisualStudio.Services.Common.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.VisualStudio.Services.WebApi.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Data.SqlClient.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Xml.XPath.XmlDocument.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\DAL_Celebrity.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\DAL_Celebrity_MSSQL.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\DAL_Celebrity.pdb
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\DAL_Celebrity_MSSQL.pdb
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\scopedcss\bundle\ANC25_WEBAPI_DLL.styles.css
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets\msbuild.ANC25_WEBAPI_DLL.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets\msbuild.ANC25_WEBAPI_DLL.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets\msbuild.build.ANC25_WEBAPI_DLL.props
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.ANC25_WEBAPI_DLL.props
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.ANC25_WEBAPI_DLL.props
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WE.4F8425AC.Up2Date
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\refint\ANC25_WEBAPI_DLL.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.pdb
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.genruntimeconfig.cache
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ref\ANC25_WEBAPI_DLL.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\andre\Desktop\4 семестр\ТПвИ\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.csproj.AssemblyReference.cache
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.AssemblyInfoInputs.cache
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.AssemblyInfo.cs
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.csproj.CoreCompileInputs.cache
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\refint\ANC25_WEBAPI_DLL.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.pdb
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\ANC25_WEBAPI_DLL.deps.json
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\ANC25_WEBAPI_DLL.runtimeconfig.json
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\ANC25_WEBAPI_DLL.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\ANC25_WEBAPI_DLL.pdb
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Azure.Core.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Azure.Identity.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Net.Http.Formatting.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.DotNet.PlatformAbstractions.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.DistributedTask.Common.Contracts.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\MS.TF.Pipelines.WebApi.NetStandard.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Azure.DevOps.Comments.WebApi.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Azure.Pipelines.WebApi.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Build2.WebApi.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Core.WebApi.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Dashboards.WebApi.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Policy.WebApi.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.SourceControl.WebApi.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Test.WebApi.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.TestManagement.WebApi.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Wiki.WebApi.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Work.WebApi.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.WorkItemTracking.Process.WebApi.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.WorkItemTracking.WebApi.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.VisualStudio.Services.TestManagement.TestPlanning.WebApi.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.VisualStudio.Services.TestResults.WebApi.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Common.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.VisualStudio.Services.Common.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.VisualStudio.Services.WebApi.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.ClientModel.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Data.SqlClient.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Memory.Data.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Text.Json.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Xml.XPath.XmlDocument.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\DAL_Celebrity.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\DAL_Celebrity_MSSQL.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\DAL_Celebrity_MSSQL.pdb
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\DAL_Celebrity.pdb
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets.build.json
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets.development.json
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets\msbuild.ANC25_WEBAPI_DLL.Microsoft.AspNetCore.StaticWebAssets.props
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets\msbuild.build.ANC25_WEBAPI_DLL.props
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.ANC25_WEBAPI_DLL.props
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.ANC25_WEBAPI_DLL.props
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets.pack.json
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\scopedcss\bundle\ANC25_WEBAPI_DLL.styles.css
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WE.4F8425AC.Up2Date
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.genruntimeconfig.cache
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab9\laba 8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ref\ANC25_WEBAPI_DLL.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\ANC25_WEBAPI_DLL.deps.json
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\ANC25_WEBAPI_DLL.runtimeconfig.json
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\ANC25_WEBAPI_DLL.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\ANC25_WEBAPI_DLL.pdb
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Azure.Core.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Azure.Identity.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Net.Http.Formatting.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.DotNet.PlatformAbstractions.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.DistributedTask.Common.Contracts.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\MS.TF.Pipelines.WebApi.NetStandard.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Azure.DevOps.Comments.WebApi.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Azure.Pipelines.WebApi.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Build2.WebApi.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Core.WebApi.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Dashboards.WebApi.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Policy.WebApi.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.SourceControl.WebApi.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Test.WebApi.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.TestManagement.WebApi.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Wiki.WebApi.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Work.WebApi.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.WorkItemTracking.Process.WebApi.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.WorkItemTracking.WebApi.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.VisualStudio.Services.TestManagement.TestPlanning.WebApi.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.VisualStudio.Services.TestResults.WebApi.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Common.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.VisualStudio.Services.Common.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.VisualStudio.Services.WebApi.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.ClientModel.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Data.SqlClient.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Memory.Data.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Text.Json.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Xml.XPath.XmlDocument.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\DAL_Celebrity.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\DAL_Celebrity_MSSQL.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\DAL_Celebrity_MSSQL.pdb
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\DAL_Celebrity.pdb
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.csproj.AssemblyReference.cache
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.AssemblyInfoInputs.cache
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.AssemblyInfo.cs
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.csproj.CoreCompileInputs.cache
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.sourcelink.json
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets.build.json
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets.development.json
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets\msbuild.ANC25_WEBAPI_DLL.Microsoft.AspNetCore.StaticWebAssets.props
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets\msbuild.build.ANC25_WEBAPI_DLL.props
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.ANC25_WEBAPI_DLL.props
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.ANC25_WEBAPI_DLL.props
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets.pack.json
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\scopedcss\bundle\ANC25_WEBAPI_DLL.styles.css
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WE.4F8425AC.Up2Date
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\refint\ANC25_WEBAPI_DLL.dll
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.pdb
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.genruntimeconfig.cache
+C:\лабы\Смелов\ТПВИ\TPVI-4sem\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ref\ANC25_WEBAPI_DLL.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\ANC25_WEBAPI_DLL.deps.json
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\ANC25_WEBAPI_DLL.runtimeconfig.json
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\ANC25_WEBAPI_DLL.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\ANC25_WEBAPI_DLL.pdb
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Net.Http.Formatting.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.DotNet.PlatformAbstractions.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.DistributedTask.Common.Contracts.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\MS.TF.Pipelines.WebApi.NetStandard.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Azure.DevOps.Comments.WebApi.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Azure.Pipelines.WebApi.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Build2.WebApi.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Core.WebApi.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Dashboards.WebApi.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Policy.WebApi.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.SourceControl.WebApi.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Test.WebApi.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.TestManagement.WebApi.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Wiki.WebApi.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Work.WebApi.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.WorkItemTracking.Process.WebApi.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.WorkItemTracking.WebApi.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.VisualStudio.Services.TestManagement.TestPlanning.WebApi.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.VisualStudio.Services.TestResults.WebApi.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.TeamFoundation.Common.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.VisualStudio.Services.Common.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.VisualStudio.Services.WebApi.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Data.SqlClient.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\System.Xml.XPath.XmlDocument.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\DAL_Celebrity.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\DAL_Celebrity_MSSQL.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\DAL_Celebrity_MSSQL.pdb
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\bin\Debug\net8.0\DAL_Celebrity.pdb
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.csproj.AssemblyReference.cache
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.AssemblyInfoInputs.cache
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.AssemblyInfo.cs
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.csproj.CoreCompileInputs.cache
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets\msbuild.ANC25_WEBAPI_DLL.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets\msbuild.build.ANC25_WEBAPI_DLL.props
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.ANC25_WEBAPI_DLL.props
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.ANC25_WEBAPI_DLL.props
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\scopedcss\bundle\ANC25_WEBAPI_DLL.styles.css
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WE.4F8425AC.Up2Date
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\refint\ANC25_WEBAPI_DLL.dll
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.pdb
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ANC25_WEBAPI_DLL.genruntimeconfig.cache
+C:\Users\vkorz\Desktop\ТПИ\8\ASPA\ANC25_WEBAPI_DLL\obj\Debug\net8.0\ref\ANC25_WEBAPI_DLL.dll

@@ -1,0 +1,21 @@
+﻿.red {
+    color: red;
+}
+
+.green {
+    color: green;
+}
+
+.magenta {
+    color: magenta;
+}
+
+.blue {
+    color: blue;
+}
+
+img {
+    display: block;
+    margin-top: 20px;
+    width: 600px;
+}

@@ -1,0 +1,49 @@
+﻿@model DAL_Celebrity_MSSQL.Celebrity;
+@{
+    ViewData["Title"] = Model.FullName;
+    Layout = "_Layout";
+}
+
+<div class="celebrity-container">
+    <div class="celebrity-header">
+        <h1>@Model.FullName</h1>
+        <div class="action-buttons">
+            <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Edit</a>
+            <a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger">Delete</a>
+        </div>
+    </div>  
+
+    <div class="celebrity-content">
+        <div class="celebrity-photo">
+            <img src="@Url.Content($"/Photos/{Model.ReqPhotoPath}")" alt="@Model.FullName" class="img-fluid" style="max-width: 200px; max-height: 175px;" />
+        </div>
+
+        <div class="celebrity-info">
+            <h3>Basic Information</h3>
+            <p><strong>Nationality:</strong> @Model.Nationality</p>
+
+            <h3>Life Events</h3>
+            <ul class="life-events">
+                @foreach (var lifeEvent in ViewBag.LifeEvents)
+                {
+                    <li>
+                        <strong>@lifeEvent.Date.ToString("yyyy-MM-dd")</strong>: @lifeEvent.Description
+                    </li>
+                }
+            </ul>
+        </div>
+    </div>
+
+<hr />
+<div class="wiki-links">
+    @if (ViewData["Wikipedia"] is Dictionary<string, string> wikiLinks)
+    {
+        foreach (var link in wikiLinks)
+        {
+            <a href="@link.Value" target="_blank" class="btn btn-outline-primary m-1">
+                @link.Key
+            </a>
+        }
+    }
+</div>
+</div>

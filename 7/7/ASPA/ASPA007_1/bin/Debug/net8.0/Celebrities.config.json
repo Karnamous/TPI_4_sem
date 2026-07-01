@@ -1,0 +1,6 @@
+﻿{
+  "Celebrities": {
+    "PhotosFolder": "C:\\Users\\vkorz\\Desktop\\ТПИ\\1\\7\\ASPA\\ASPA007_1\\wwwroot\\photo",
+    "ConnectionString": "Data Source=(localdb)\\MSSQLLocalDB;Initial Catalog=LES01;Integrated Security=True;TrustServerCertificate=True;"
+  }
+}

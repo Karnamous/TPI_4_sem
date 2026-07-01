@@ -1,0 +1,54 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Celebrities</title>
+    <script src="/Celebrities.js" defer></script>
+    <style>
+
+        #photos {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px; 
+            padding: 15px;
+            background-color: #f8f9fa;
+            border-bottom: 2px solid #ddd;
+        }
+
+
+            #photos img {
+                width: 130px; 
+                height: 130px;
+                object-fit: cover; 
+                border: 1px solid #ccc;
+                cursor: pointer; 
+                transition: 0.3s;
+            }
+
+ 
+                #photos img:hover {
+                    border-color: #007bff;
+                    transform: scale(1.05); 
+                }
+
+        #events {
+            padding: 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        .event-line {
+            margin: 5px 0;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 3px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Celebrities</h1>
+
+    <div id="photos" class="photo-grid"></div>
+
+
+    <div id="events"></div>
+</body>
+</html>
